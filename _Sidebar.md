@@ -1,3 +1,1 @@
-**Usage**
-* [[Installation]]
-  * [Clear Linux](https://github.com/01org/cc-oci-runtime/wiki/Installing-Clear-Containers-on-Clear-Linux)
+[Migrating COR to the CC2.1 Architecture](https://github.com/gorozco1/cc-oci-runtime/wiki/Migrating-COR-to-the-CC2.1-Architecture)
