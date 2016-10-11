@@ -1,9 +1,5 @@
 #Migrating COR to the CC2.1 Architecture
 
-
-.. contents::
-.. sectnum::
-
 ## Overview
 
 This document describes a plan for how to move the [cc-oci-runtime](https://github.com/01org/cc-oci-runtime) code from the CC 2.0 architecture to the CC 2.1 architecture.
