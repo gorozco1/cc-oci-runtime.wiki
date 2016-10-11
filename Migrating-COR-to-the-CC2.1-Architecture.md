@@ -158,7 +158,4 @@ Note that `cc-shim` will handle returning the exit code of the workload started 
 
 # References
 
-* [CC 2.1 - Evolving the host/guest interaction](https://docs.google.com/presentation/d/1Fqb-sACLXo5zWa_MowJukzoJmw6bi1hNODyPQdbXkno/edit?pli=1#slide=id.p)
-
-* [Hyperstart Protocol](https://docs.google.com/document/d/1L0bPa4EnKkCdiAqXhfKWOxBsl0j5_Hv-RLQSU7D8H7I/edit?pli=1)
-
+WIP
